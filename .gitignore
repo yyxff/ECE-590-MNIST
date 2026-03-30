@@ -1,0 +1,21 @@
+# Datasets and preprocessed data
+data/
+*.pt
+
+# Model weights
+*.pth
+
+# PDF (auto-generated from report.md)
+*.pdf
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/

@@ -1,0 +1,5 @@
+{
+  "model_filename": "best_model.pth",
+  "model_name": "paramb_256_784_softmax",
+  "num_classes": 10
+}

@@ -1,0 +1,10 @@
+{
+  "name": "paramb_256_256",
+  "model": "paramb_256_256",
+  "num_classes": 1,
+  "data": "./processed_mnist_49.pt",
+  "batch_size": 64,
+  "lr": 0.01,
+  "epochs": 1000,
+  "patience": 5
+}

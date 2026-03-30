@@ -1,0 +1,5 @@
+{
+  "model_filename": "best_model.pth",
+  "model_name": "paramb_512_256",
+  "num_classes": 1
+}

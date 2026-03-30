@@ -1,0 +1,10 @@
+{
+  "name": "paramb_256_784_softmax",
+  "model": "paramb_256_784_softmax",
+  "num_classes": 10,
+  "data": "./processed_mnist_10.pt",
+  "batch_size": 64,
+  "lr": 0.05,
+  "epochs": 1000,
+  "patience": 5
+}

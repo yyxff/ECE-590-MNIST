@@ -1,0 +1,12 @@
+{
+  "test_size": 10000,
+  "accuracy": 0.9792,
+  "tp": null,
+  "tn": null,
+  "fp": null,
+  "fn": null,
+  "precision": null,
+  "recall": null,
+  "f1": null,
+  "num_classes": 10
+}
